@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>秦香味 · 新店试营业啦</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#e8e0d3;display:flex;justify-content:center;align-items:center;min-height:100vh;font-family:'Noto Serif SC','宋体',serif;padding:20px}
+.poster{max-width:750px;width:100%;background:#fdf6e7;border-radius:28px;padding:40px 35px 45px;box-shadow:0 25px 50px -12px rgba(0,0,0,0.25);border:1px solid rgba(200,170,110,0.3);position:relative;overflow:hidden;color:#4a3b2f}
+.poster::before,.poster::after{content:"";position:absolute;left:30px;right:30px;height:2px;background:linear-gradient(90deg,transparent,#c9a96e,#b28b4b,#c9a96e,transparent);opacity:0.7}
+.poster::before{top:25px}
+.poster::after{bottom:25px}
+.header{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:30px;z-index:2;position:relative}
+.header-left{flex:1}
+.brand-title{font-size:3.8rem;font-weight:700;letter-spacing:6px;color:#3e2c1c;margin-bottom:6px;text-shadow:2px 2px 0 rgba(200,160,80,0.15)}
+.brand-title span{font-size:2rem;letter-spacing:3px;color:#b45f2a;margin-left:8px}
+.trial-badge{display:flex;gap:10px;margin:12px 0 10px;flex-wrap:wrap;align-items:center}
+.new-open{background:linear-gradient(135deg,#c9a96e,#b28b4b);color:white;font-weight:700;padding:8px 18px;border-radius:40px;font-size:1.2rem;letter-spacing:3px}
+.activity-time{color:#5e4630;font-weight:700;font-size:1.2rem;letter-spacing:1px;border:2px solid #c9a96e;padding:8px 18px;border-radius:40px;background:rgba(255,250,240,0.7)}
+.promo-detail{font-size:1.5rem;font-weight:700;color:#b45f2a;background:rgba(253,246,231,0.9);display:inline-block;padding:10px 22px;border-radius:40px;margin-top:8px;border:1px dashed #c9a96e;line-height:1.5}
+.promo-detail .highlight{color:#c0392b;font-size:1.7rem;font-weight:800}
+.promo-detail .sub{display:block;font-size:1rem;color:#7f6e58;font-weight:500;margin-top:2px;letter-spacing:1px}
+/* 海碧照片往左移动更多 */
+.header-right{flex-shrink:0;margin-left:-100px;margin-top:5px;display:flex;flex-direction:column;align-items:center;gap:50px}
+.haibi-img{height:8rem;width:auto;filter:drop-shadow(0 8px 16px rgba(0,0,0,0.2));transform:rotate(6deg);border-radius:10px}
+.tags-vertical{display:flex;flex-direction:column;gap:5px;align-items:center;margin-top:-30px;margin-left:-160px}
+.tags-vertical span{font-weight:700;letter-spacing:4px}
+.tag1{font-size:1.2rem;color:#27ae60}
+.tag2{font-size:1.8rem;color:#c0392b}
+.tag3{font-size:1.1rem;color:#e67e22}
+.food-section{margin:35px 0 30px;text-align:center;z-index:2;position:relative}
+.section-title{font-size:1.8rem;letter-spacing:5px;color:#5c4b38;margin-bottom:25px;font-weight:600;display:flex;align-items:center;justify-content:center;gap:18px}
+.section-title::before,.section-title::after{content:"";height:1px;width:60px;background:#c9a96e;opacity:0.7}
+.plate-container{background:radial-gradient(circle at 35% 30%,#fefefb,#e8e0d1);border-radius:55% 45% 50% 50%/52% 48% 52% 48%;max-width:580px;margin:0 auto;padding:30px 20px 25px;box-shadow:0 22px 40px rgba(0,0,0,0.25),inset 0 5px 15px rgba(255,255,255,0.95)}
+.food-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px 15px;position:relative;z-index:3}
+.food-item{aspect-ratio:1/1;border-radius:22px;overflow:hidden;box-shadow:0 12px 18px -8px rgba(0,0,0,0.3),0 0 0 4px white,0 0 0 6px rgba(180,150,100,0.35);background:#fefefe}
+.food-item img{width:100%;height:100%;object-fit:cover;display:block}
+.food-item:nth-child(1){transform:rotate(-2deg)}
+.food-item:nth-child(2){transform:rotate(1.5deg)}
+.food-item:nth-child(3){transform:rotate(-1deg)}
+.food-item:nth-child(4){transform:rotate(2.5deg)}
+.food-item:nth-child(5){transform:rotate(-1.8deg)}
+.food-item:nth-child(6){transform:rotate(1.2deg)}
+.footer{text-align:center;margin-top:35px;z-index:2;position:relative}
+.address-box{background:linear-gradient(to bottom,#fff9ef,#faf3e6);display:inline-block;padding:16px 42px;border-radius:60px;font-size:1.45rem;font-weight:600;letter-spacing:3px;color:#3e3629;border:1px solid #dac29c;margin-bottom:12px}
+.address-detail{font-weight:700;color:#5e4630}
+.footer-note{font-size:1.1rem;color:#7f6e58;letter-spacing:1px;line-height:1.6;margin-top:8px}
+.footer-note span{color:#c0392b;font-weight:600}
+</style>
+</head>
+<body>
+<div class="poster">
+<div class="header">
+<div class="header-left">
+<h1 class="brand-title">秦香味 <span>新店试营业啦！</span></h1>
+<div class="trial-badge">
+<span class="new-open">试业活动</span>
+<span class="activity-time">活动时间：5月1日 9:00-21:30</span>
+</div>
+<div class="promo-detail">
+<span class="highlight">🎁 到店消费送海碧汽水一瓶</span>
+<span class="sub">（单人任意消费即送）</span>
+</div>
+</div>
+<div class="header-right">
+<img src="IMG_7215.png" alt="海碧汽水" class="haibi-img">
+<div class="tags-vertical">
+<span class="tag1">干净</span>
+<span class="tag2">卫生</span>
+<span class="tag3">分量足</span>
+</div>
+</div>
+</div>
+<div class="food-section">
+<div class="section-title">· 甄选食材 ·</div>
+<div class="plate-container">
+<div class="food-grid">
+<div class="food-item"><img src="IMG_7239.jpg" alt="食材"></div>
+<div class="food-item"><img src="IMG_7240.jpg" alt="食材"></div>
+<div class="food-item"><img src="IMG_7241.jpg" alt="食材"></div>
+<div class="food-item"><img src="IMG_7242.jpg" alt="食材"></div>
+<div class="food-item"><img src="IMG_7243.jpg" alt="食材"></div>
+<div class="food-item"><img src="IMG_7244.jpg" alt="食材"></div>
+</div>
+<div style="text-align:center;margin-top:12px;font-size:0.9rem;color:#b1977a;letter-spacing:2px;">新鲜现做 · 本味秦香</div>
+</div>
+</div>
+<div class="footer">
+<div class="address-box">📍 <span class="address-detail">地址：伊川农商银行（彭婆支行）南50米</span></div>
+<div class="footer-note">
+如有怠慢 请见谅~ <span>欢迎提意见！</span><br>主打听劝，会改！
+</div>
+</div>
+</div>
+</body>
+</html>
